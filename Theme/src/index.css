@@ -1,0 +1,568 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==============================
+   DEFAULT THEME - LIGHT
+================================ */
+
+:root {
+  --app-bg: #f5f6fc;
+  --card-bg: #ffffff;
+  --text-color: #20213a;
+  --muted-color: #777b91;
+  --accent-color: #7657f6;
+  --border-color: #e8e8f1;
+  --soft-accent: #eeeaff;
+
+  --sidebar-bg: #ffffff;
+  --sidebar-text: #20213a;
+  --sidebar-muted: #777b91;
+
+  --hero-start: #5540b8;
+  --hero-middle: #7657f6;
+  --hero-end: #a18aff;
+
+  --shadow-color: rgba(118, 87, 246, 0.12);
+}
+
+/* ==============================
+   DARK THEME
+================================ */
+
+.dark {
+  --app-bg: #111322;
+  --card-bg: #1b1e32;
+  --text-color: #f5f5ff;
+  --muted-color: #a3a5ba;
+  --accent-color: #a18aff;
+  --border-color: #30334a;
+  --soft-accent: #302852;
+
+  --sidebar-bg: #17192b;
+  --sidebar-text: #f5f5ff;
+  --sidebar-muted: #a3a5ba;
+
+  --hero-start: #30245f;
+  --hero-middle: #5540a0;
+  --hero-end: #9279df;
+
+  --shadow-color: rgba(161, 138, 255, 0.12);
+}
+
+/* ==============================
+   BLUE THEME
+================================ */
+
+.blue {
+  --app-bg: #eef5ff;
+  --card-bg: #ffffff;
+  --text-color: #17345e;
+  --muted-color: #647b9b;
+  --accent-color: #2878ed;
+  --border-color: #d8e7ff;
+  --soft-accent: #e0edff;
+
+  --sidebar-bg: #17345e;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #c2d7f5;
+
+  --hero-start: #164b9b;
+  --hero-middle: #2878ed;
+  --hero-end: #68a5f5;
+
+  --shadow-color: rgba(40, 120, 237, 0.12);
+}
+
+/* ==============================
+   GREEN THEME
+================================ */
+
+.green {
+  --app-bg: #effaf4;
+  --card-bg: #ffffff;
+  --text-color: #174b35;
+  --muted-color: #668775;
+  --accent-color: #16a36a;
+  --border-color: #d5efdf;
+  --soft-accent: #dcf8e8;
+
+  --sidebar-bg: #174b35;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #bce5ce;
+
+  --hero-start: #145c3c;
+  --hero-middle: #16a36a;
+  --hero-end: #62c997;
+
+  --shadow-color: rgba(22, 163, 106, 0.12);
+}
+
+/* ==============================
+   RED THEME
+================================ */
+
+.red {
+  --app-bg: #fff1f2;
+  --card-bg: #ffffff;
+  --text-color: #881337;
+  --muted-color: #9f5368;
+  --accent-color: #e11d48;
+  --border-color: #fecdd3;
+  --soft-accent: #ffe4e6;
+
+  --sidebar-bg: #881337;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #ffd1dc;
+
+  --hero-start: #881337;
+  --hero-middle: #e11d48;
+  --hero-end: #fb7185;
+
+  --shadow-color: rgba(225, 29, 72, 0.12);
+}
+
+/* ==============================
+   BROWN THEME
+================================ */
+
+.brown {
+  --app-bg: #f8f1e9;
+  --card-bg: #ffffff;
+  --text-color: #573b2a;
+  --muted-color: #92745f;
+  --accent-color: #8b5e3c;
+  --border-color: #e8d5c2;
+  --soft-accent: #efe0d0;
+
+  --sidebar-bg: #573b2a;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #e4cbb7;
+
+  --hero-start: #573b2a;
+  --hero-middle: #8b5e3c;
+  --hero-end: #c08b61;
+
+  --shadow-color: rgba(139, 94, 60, 0.12);
+}
+
+/* ==============================
+   YELLOW THEME
+================================ */
+
+.yellow {
+  --app-bg: #fffbeb;
+  --card-bg: #ffffff;
+  --text-color: #713f12;
+  --muted-color: #a17b37;
+  --accent-color: #d99b08;
+  --border-color: #fde68a;
+  --soft-accent: #fef3c7;
+
+  --sidebar-bg: #713f12;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #f9dfa0;
+
+  --hero-start: #94630a;
+  --hero-middle: #d99b08;
+  --hero-end: #f5c84b;
+
+  --shadow-color: rgba(217, 155, 8, 0.12);
+}
+
+/* ==============================
+   ORANGE THEME
+================================ */
+
+.orange {
+  --app-bg: #fff7ed;
+  --card-bg: #ffffff;
+  --text-color: #7c2d12;
+  --muted-color: #a66b4b;
+  --accent-color: #f97316;
+  --border-color: #fed7aa;
+  --soft-accent: #ffedd5;
+
+  --sidebar-bg: #7c2d12;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #ffd3b3;
+
+  --hero-start: #9a3412;
+  --hero-middle: #f97316;
+  --hero-end: #fbad61;
+
+  --shadow-color: rgba(249, 115, 22, 0.12);
+}
+
+/* ==============================
+   PINK THEME
+================================ */
+
+.pink {
+  --app-bg: #fdf2f8;
+  --card-bg: #ffffff;
+  --text-color: #831843;
+  --muted-color: #a65b82;
+  --accent-color: #ec4899;
+  --border-color: #fbcfe8;
+  --soft-accent: #fce7f3;
+
+  --sidebar-bg: #831843;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #f8c7df;
+
+  --hero-start: #9d174d;
+  --hero-middle: #ec4899;
+  --hero-end: #f59ac6;
+
+  --shadow-color: rgba(236, 72, 153, 0.12);
+}
+
+/* ==============================
+   TEAL THEME
+================================ */
+
+.teal {
+  --app-bg: #f0fdfa;
+  --card-bg: #ffffff;
+  --text-color: #134e4a;
+  --muted-color: #52827e;
+  --accent-color: #0d9488;
+  --border-color: #99f6e4;
+  --soft-accent: #ccfbf1;
+
+  --sidebar-bg: #134e4a;
+  --sidebar-text: #ffffff;
+  --sidebar-muted: #b8eee6;
+
+  --hero-start: #115e59;
+  --hero-middle: #0d9488;
+  --hero-end: #5eead4;
+
+  --shadow-color: rgba(13, 148, 136, 0.12);
+}
+
+/* ==============================
+   ROSEWOOD THEME
+================================ */
+
+.rosewood {
+  --app-bg: #1e1219;
+  --card-bg: #2b1b24;
+  --text-color: #f8eaf0;
+  --muted-color: #c0a5b2;
+  --accent-color: #e58aa5;
+  --border-color: #49303d;
+  --soft-accent: #432b38;
+
+  --sidebar-bg: #24151e;
+  --sidebar-text: #f8eaf0;
+  --sidebar-muted: #c9a7b7;
+
+  --hero-start: #542638;
+  --hero-middle: #9b4968;
+  --hero-end: #d47a98;
+
+  --shadow-color: rgba(229, 138, 165, 0.12);
+}
+
+/* ==============================
+   GLOBAL STYLES
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--app-bg);
+  color: var(--text-color);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ==============================
+   APP LAYOUT
+================================ */
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: var(--app-bg);
+  color: var(--text-color);
+}
+
+/* ==============================
+   THEME UTILITIES
+================================ */
+
+.theme-page {
+  min-height: 100vh;
+  background: var(--app-bg);
+  color: var(--text-color);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.theme-card {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+.theme-muted {
+  color: var(--muted-color);
+}
+
+.theme-accent {
+  background: var(--accent-color);
+  color: #ffffff;
+}
+
+.theme-accent-text {
+  color: var(--accent-color);
+}
+
+.theme-soft {
+  background: var(--soft-accent);
+  color: var(--accent-color);
+}
+
+/* ==============================
+   SIDEBAR
+================================ */
+
+.side-panel {
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 13px 15px;
+
+  border-radius: 14px;
+
+  color: var(--sidebar-muted);
+
+  transition: all 0.25s ease;
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.nav-item.active {
+  background: linear-gradient(
+    110deg,
+    var(--accent-color),
+    var(--hero-end)
+  );
+
+  color: white;
+
+  box-shadow: 0 8px 25px var(--shadow-color);
+}
+
+/* ==============================
+   NAVBAR
+================================ */
+
+.navbar {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-color);
+}
+
+/* ==============================
+   SURFACE / CARDS
+================================ */
+
+.surface {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 22px;
+  color: var(--text-color);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.surface:hover {
+  box-shadow: 0 14px 35px var(--shadow-color);
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.hero-panel {
+  position: relative;
+  overflow: hidden;
+
+  border-radius: 28px;
+
+  color: white;
+
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(255, 255, 255, 0.2),
+      transparent 25%
+    ),
+    linear-gradient(
+      120deg,
+      var(--hero-start),
+      var(--hero-middle) 60%,
+      var(--hero-end)
+    );
+}
+
+.hero-orb {
+  position: absolute;
+
+  width: 230px;
+  height: 230px;
+
+  border: 35px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 50%;
+
+  right: -50px;
+  top: -100px;
+}
+
+/* ==============================
+   STATISTIC CARDS
+================================ */
+
+.metric-card {
+  background: var(--card-bg);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 22px;
+
+  padding: 22px;
+
+  color: var(--text-color);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 15px 30px var(--shadow-color);
+}
+
+/* ==============================
+   MOBILE NAVIGATION
+================================ */
+
+.mobile-nav {
+  background: var(--card-bg);
+
+  border-top: 1px solid var(--border-color);
+
+  color: var(--text-color);
+}
+
+/* ==============================
+   INPUT FIELDS
+================================ */
+
+.theme-input {
+  width: 100%;
+
+  padding: 12px 15px;
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 12px;
+
+  background: var(--app-bg);
+
+  color: var(--text-color);
+
+  outline: none;
+
+  transition: border 0.2s ease;
+}
+
+.theme-input:focus {
+  border-color: var(--accent-color);
+}
+
+/* ==============================
+   SCROLLBAR
+================================ */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--app-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-color);
+  border-radius: 20px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 767px) {
+  .dashboard-content {
+    padding-bottom: 105px;
+  }
+
+  .hero-panel {
+    border-radius: 22px;
+  }
+
+  .metric-card {
+    padding: 18px;
+  }
+}
+
+@media (min-width: 768px) {
+  .dashboard-content {
+    padding-bottom: 30px;
+  }
+}
